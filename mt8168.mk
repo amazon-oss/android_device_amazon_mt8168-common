@@ -10,6 +10,11 @@ PRODUCT_COPY_FILES += \
 # Dexpreopt
 PRODUCT_DEX_PREOPT_DEFAULT_COMPILER_FILTER := speed
 
+# GMS
+ifeq ($(WITH_GMS),true)
+GMS_MAKEFILE=gms_minimal.mk
+endif
+
 # Health
 PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
