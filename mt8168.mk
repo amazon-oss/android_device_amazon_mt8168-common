@@ -17,6 +17,9 @@ TARGET_BOARD_PLATFORM := mt8168
 PRODUCT_PACKAGES += \
     init.recovery.mt8168.rc
 
+# Shipping API level
+BOARD_SHIPPING_API_LEVEL := 30
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
