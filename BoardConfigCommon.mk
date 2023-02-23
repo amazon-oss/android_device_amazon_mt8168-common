@@ -18,5 +18,9 @@ TARGET_2ND_CPU_ABI := armeabi-v7a
 TARGET_2ND_CPU_ABI2 := armeabi
 TARGET_2ND_CPU_VARIANT := cortex-a53
 
+# Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := $(TARGET_DEVICE)
+TARGET_NO_BOOTLOADER := true
+
 # Inherit the proprietary files
 include vendor/amazon/mt8168-common/BoardConfigVendor.mk
