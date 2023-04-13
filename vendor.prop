@@ -15,6 +15,7 @@ ro.vendor.mtk_pq_support=2
 ro.lmk.kill_heaviest_task=true
 
 # Media
+media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.vendor.mtk_config_max_dram_size=0xC0000000
 ro.vendor.mtk_sec_video_path_support=1
 
