@@ -1,5 +1,8 @@
 # Bluetooth
 ro.bt.bdaddr_path=/data/vendor/bluetooth/bdaddr
+ro.vendor.bluetooth.workaround.erroneous_data_reporting=true
+ro.vendor.bluetooth.workaround.le_extended_advertising=true
+ro.vendor.bluetooth.workaround.sniff_subrating=true
 
 # Dalvik
 dalvik.vm.dex2oat64.enabled=true
