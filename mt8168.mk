@@ -85,6 +85,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
     FrameworksResOverlayCommon \
+    LineageSettingsOverlayCommon \
     MssiWifiCountryOverlay \
     NcmTetheringOverlay \
     TetheringResOverlayCommon
