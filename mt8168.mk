@@ -88,6 +88,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
     MssiWifiCountryOverlay \
+    NcmTetheringOverlay \
     TetheringResOverlayCommon
 
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
