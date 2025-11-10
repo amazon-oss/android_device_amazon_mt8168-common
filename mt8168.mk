@@ -87,6 +87,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
+    FrameworkResOverlayAnimation \
     FrameworksResOverlayCommon \
     Launcher3OverlayCommon \
     LineageSettingsOverlayCommon \
