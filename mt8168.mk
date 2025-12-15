@@ -90,6 +90,7 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayCommon \
     Launcher3OverlayCommon \
     LineageSettingsOverlayCommon \
+    LineageSettingsProviderOverlayCommon \
     MssiWifiCountryOverlay \
     NcmTetheringOverlay \
     SystemUIOverlayCommon \
