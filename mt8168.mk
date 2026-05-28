@@ -83,10 +83,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 # Overlay
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
-PRODUCT_PACKAGES += \
-    MssiFrameworkOverlay \
-    MssiNetworkStackOverlay \
-    MssiWifiOverlay
+$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 # Permissions
 PRODUCT_COPY_FILES += \
