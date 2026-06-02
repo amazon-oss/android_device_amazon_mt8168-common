@@ -17,6 +17,10 @@ TARGET_BOARD_PLATFORM := mt8168
 PRODUCT_PACKAGES += \
     init.recovery.mt8168.rc
 
+# Rootdir
+PRODUCT_PACKAGES += \
+    ueventd.mt8168.rc
+
 # Shipping API level
 BOARD_SHIPPING_API_LEVEL := 30
 
