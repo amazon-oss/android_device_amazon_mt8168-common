@@ -1,0 +1,3 @@
+# USB
+sys.usb.ffs.aio_compat=true
+vendor.usb.controller=11201000.usb

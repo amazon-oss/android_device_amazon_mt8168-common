@@ -1,3 +1,5 @@
+import /vendor/etc/init/hw/init.mt8168.usb.rc
+
 on early-init
     # Preloader
     write /sys/block/mmcblk0boot0/ro_lock_until_next_power_on 1
