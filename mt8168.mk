@@ -31,6 +31,9 @@ PRODUCT_COPY_FILES += \
 # Platform
 TARGET_BOARD_PLATFORM := mt8168
 
+# Properties
+include hardware/mediatek/configs/properties/vendor_logtag.mk
+
 # Recovery
 PRODUCT_PACKAGES += \
     init.recovery.mt8168.rc
