@@ -14,6 +14,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/amazon/mt8168-common',
+    'hardware/mediatek',
 ]
 
 blob_fixups: blob_fixups_user_type = {
