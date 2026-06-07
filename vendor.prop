@@ -30,6 +30,12 @@ ro.vendor.mtk_in_house_tee_support=true
 sys.usb.ffs.aio_compat=true
 vendor.usb.controller=11201000.usb
 
+# WMT
+persist.vendor.connsys.chipid=-1
+persist.vendor.connsys.dynamic.dump=0
+persist.vendor.connsys.patch.version=-1
+vendor.connsys.driver.ready=no
+
 # ZRAM
 mmd.zram.comp_algorithm=lz4
 mmd.zram.enabled=true
