@@ -95,3 +95,9 @@ vendor/etc/init/kisd.rc
 vendor/lib/libtz_uree.so
 vendor/lib64/libtz_uree.so
 vendor/lib64/liburee_meta_drmkeyinstall_v2.so
+
+# WMT
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/firmware/soc1_0_patch_mcu_1a_1_hdr.bin
+vendor/firmware/soc1_0_ram_mcu_1a_1_hdr.bin

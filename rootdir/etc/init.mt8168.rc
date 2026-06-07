@@ -1,3 +1,4 @@
+import /vendor/etc/init/hw/init.mt8168.connectivity.rc
 import /vendor/etc/init/hw/init.mt8168.usb.rc
 
 on early-init

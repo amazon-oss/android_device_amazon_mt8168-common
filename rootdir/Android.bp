@@ -4,6 +4,13 @@
 //
 
 prebuilt_etc {
+    name: "init.mt8168.connectivity.rc",
+    src: "etc/init.mt8168.connectivity.rc",
+    sub_dir: "init/hw",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.mt8168.rc",
     src: "etc/init.mt8168.rc",
     sub_dir: "init/hw",
