@@ -1,5 +1,8 @@
 # Unpinned blobs from Amazon/quartz/quartz:11/RS8338.3339N/0030132734720:user/amz-p,release-keys
 
+# Bluetooth
+vendor/firmware/soc1_0_ram_bt_1a_1_hdr.bin
+
 # Display
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
 vendor/bin/hw/hidl_aal_client
