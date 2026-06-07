@@ -33,6 +33,9 @@ ro.vendor.mtk_in_house_tee_support=true
 # USB
 vendor.usb.controller=11201000.usb
 
+# Wi-Fi
+ro.vendor.wifi.sap.interface=ap0
+
 # WMT
 persist.vendor.connsys.chipid=-1
 persist.vendor.connsys.dynamic.dump=0

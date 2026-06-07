@@ -1,12 +1,19 @@
 on post-fs-data
     mkdir /data/vendor/stp_dump 0755 system system
     mkdir /data/vendor/connsyslog 0755 system system
+    mkdir /data/vendor/wifi 0770 wifi wifi
+    mkdir /data/vendor/wifi/wpa 0770 wifi wifi
+    mkdir /data/vendor/wifi/wpa/sockets 0770 wifi wifi
 
 on boot
     insmod /vendor/lib/modules/wmt_drv.ko
 
 on property:vendor.connsys.driver.ready=yes
     insmod /vendor/lib/modules/bt_drv.ko
+    insmod /vendor/lib/modules/wmt_chrdev_wifi.ko
+    insmod /vendor/lib/modules/wlan_drv_gen4m.ko
+    wait /dev/wmtWifi
+    write /dev/wmtWifi "C"
 
 service wmt_launcher /vendor/bin/wmt_launcher -p /vendor/firmware/ -o 1
     class early_hal

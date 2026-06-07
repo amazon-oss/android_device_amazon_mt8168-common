@@ -99,6 +99,12 @@ vendor/lib/libtz_uree.so
 vendor/lib64/libtz_uree.so
 vendor/lib64/liburee_meta_drmkeyinstall_v2.so
 
+# Wi-Fi
+vendor/etc/wifi/p2p_supplicant_overlay.conf
+vendor/etc/wifi/wpa_supplicant_overlay.conf
+vendor/firmware/WIFI_RAM_CODE_soc1_0_1a_1.bin
+vendor/firmware/soc1_0_ram_wifi_1a_1_hdr.bin
+
 # WMT
 vendor/bin/wmt_launcher
 vendor/bin/wmt_loader
