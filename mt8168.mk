@@ -25,6 +25,9 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/devic
 $(call soong_config_set,lineage_health,charging_control_charging_enabled,0 0)
 $(call soong_config_set,lineage_health,charging_control_charging_disabled,0 1)
 
+# Kernel
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
