@@ -26,6 +26,8 @@ namespace_imports = [
 blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libui-v30.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V1-ndk_platform.so', 'android.hardware.graphics.common-V7-ndk.so'),
+    'vendor/lib/libwvhidl.so': blob_fixup()
+        .add_needed('libcrypto_shim.so'),
     'vendor/lib64/hw/vendor.mediatek.hardware.pq@2.6-impl.so': blob_fixup()
         .replace_needed('libutils.so', 'libutils-v32.so'),
     'vendor/lib64/libaalservice.so': blob_fixup()
