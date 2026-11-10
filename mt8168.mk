@@ -97,7 +97,8 @@ BOARD_SHIPPING_API_LEVEL := 30
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/amazon \
-    hardware/mediatek
+    hardware/mediatek \
+    hardware/mediatek/wlan/wifi_hal
 
 # Touch
 PRODUCT_COPY_FILES += \
@@ -133,7 +134,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
-    libwifi-hal-wrapper:64 \
     wpa_supplicant \
     wpa_supplicant.conf
 
