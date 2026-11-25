@@ -1,3 +1,8 @@
 # USB
 sys.usb.ffs.aio_compat=true
 vendor.usb.controller=11201000.usb
+
+# ZRAM
+mmd.zram.comp_algorithm=lz4
+mmd.zram.enabled=true
+mmd.zram.size=50%
