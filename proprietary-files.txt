@@ -92,6 +92,19 @@ vendor/lib/libion_ulit.so
 vendor/lib64/libion_mtk.so
 vendor/lib64/libion_ulit.so
 
+# Media
+vendor/etc/init/android.hardware.media.omx@1.0-mtk-service.rc
+vendor/etc/seccomp_policy/mediacodec.policy
+vendor/lib/libbwc.so
+vendor/lib/libstagefrighthw.so
+system/apex/com.android.vndk.current/lib/libui.so:vendor/lib/libui-v30.so;FIX_SONAME
+vendor/lib/vendor.mediatek.hardware.pq@2.1.so
+vendor/lib/vendor.mediatek.hardware.pq@2.2.so
+vendor/lib/vendor.mediatek.hardware.pq@2.3.so
+vendor/lib/vendor.mediatek.hardware.pq@2.4.so
+vendor/lib/vendor.mediatek.hardware.pq@2.5.so
+vendor/lib64/libbwc.so
+
 # TEE
 vendor/bin/kisd
 vendor/etc/init/kisd.rc
