@@ -4,6 +4,9 @@
 vendor/lib/libmtk_drvb.so
 vendor/lib64/libmtk_drvb.so
 
+# Gatekeeper
+vendor/lib64/hw/gatekeeper.mt8168.so
+
 # TEE
 vendor/bin/kisd
 vendor/etc/init/kisd.rc
