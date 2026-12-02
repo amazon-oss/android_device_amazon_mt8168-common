@@ -145,6 +145,12 @@ on boot
     write /proc/sys/vm/dirty_writeback_centisecs 300
     write /proc/sys/vm/min_free_kbytes 32768
 
+    # Performance
+    write /dev/cpuset/background/cpus 0
+    write /dev/cpuset/restricted/cpus 0-1
+    write /dev/cpuset/system-background/cpus 0-2
+    write /dev/cpuctl/background/cpu.shares 52
+
     # Power
     chmod 0660 /sys/power/autosleep
 
@@ -153,6 +159,16 @@ on boot
     chmod 0660 /sys/touchscreen/link_input_dev/gesture_wakeup
 
 on property:sys.boot_completed=1
+    # Performance
+    write /proc/perfmgr/boost_ctrl/dram_ctrl/ddr 2
+    write /proc/sys/kernel/sched_migration_cost_ns 33000
+    write /proc/sys/kernel/sched_min_granularity_ns 1500000
+    write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor "schedutil"
+    write /sys/devices/system/cpu/eas/enable 2
+
+    # Power
+    setprop vendor.powerhal.init 1
+
     # Storage
     write /sys/block/dm-0/queue/read_ahead_kb 128
     write /sys/block/dm-1/queue/read_ahead_kb 128
