@@ -19,6 +19,7 @@ PRODUCT_PACKAGES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
+    init.mt8168.rc \
     ueventd.mt8168.rc
 
 # Shipping API level
