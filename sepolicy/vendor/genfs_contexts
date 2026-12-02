@@ -1,0 +1,12 @@
+# Charger
+genfscon sysfs /devices/platform/charger/current_cmd                                    u:object_r:sysfs_battery_cmd:s0
+
+# Proc
+genfscon proc /sys/kernel/sched_min_granularity_ns                                      u:object_r:proc_sched_min_granularity_ns:s0
+genfscon proc /sys/vm/min_free_kbytes                                                   u:object_r:proc_min_free_kbytes:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/soc/1023c000.gce/wakeup                                u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11201000.usb/dual_role_usb/dual-role-usb20/wakeup  u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/11201000.usb/wakeup                                u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:mt-pmic/soc:mt-pmic:mt635x-auxadc/wakeup       u:object_r:sysfs_wakeup:s0
