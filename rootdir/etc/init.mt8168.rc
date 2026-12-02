@@ -58,6 +58,21 @@ on post-fs-data
     chmod 0660 /dev/mtk_rrc
     chown system media /dev/mtk_rrc
 
+    # Media
+    chmod 0660 /dev/vcu
+    chown media system /dev/vcu
+    chmod 0660 /dev/video0
+    chown media system /dev/video0
+    chmod 0660 /dev/video1
+    chown media system /dev/video1
+    chmod 0664 /sys/bus/platform/drivers/emi_ctrl/concurrency_scenario
+    chown media media /sys/bus/platform/drivers/emi_ctrl/concurrency_scenario
+
+    mkdir /data/vendor/vcodec 0770 media system
+    mkdir /data/vendor/vcodec/in 0770 media system
+    mkdir /data/vendor/vcodec/log 0770 media system
+    mkdir /data/vendor/vcodec/out 0770 media system
+
     # NVRAM
     chown system system /mnt/vendor/nvcfg
     chmod 0771 /mnt/vendor/nvcfg

@@ -16,6 +16,10 @@ ro.vendor.mtk_pq_support=2
 # LMK
 ro.lmk.kill_heaviest_task=true
 
+# Media
+ro.vendor.mtk_config_max_dram_size=0xC0000000
+ro.vendor.mtk_sec_video_path_support=1
+
 # SurfaceFlinger
 debug.sf.early.app.duration=17666666
 debug.sf.early.sf.duration=15666667
