@@ -62,6 +62,9 @@ TARGET_USERIMAGES_USE_EXT4 := true
 # Recovery
 TARGET_RECOVERY_PIXEL_FORMAT := BGRA_8888
 
+# Security patch
+VENDOR_SECURITY_PATCH := 2025-09-01
+
 # SEPolicy
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
 
