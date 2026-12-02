@@ -108,3 +108,11 @@ on property:sys.boot_completed=1
     write /sys/block/mmcblk0/queue/iostats 1
     write /sys/block/mmcblk0/queue/nr_requests 128
     write /sys/block/mmcblk0/queue/read_ahead_kb 128
+
+on property:vendor.hwc.video_mode=0
+    # Display
+    exec /vendor/bin/hw/hidl_aal_client 0
+
+on property:vendor.hwc.video_mode=1
+    # Display
+    exec /vendor/bin/hw/hidl_aal_client 2
