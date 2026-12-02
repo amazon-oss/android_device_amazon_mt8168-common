@@ -88,6 +88,7 @@ PRODUCT_PACKAGES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
+    init.btmac.sh \
     init.mt8168.connectivity.rc \
     init.mt8168.rc \
     ueventd.mt8168.rc
