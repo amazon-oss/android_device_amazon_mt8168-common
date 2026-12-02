@@ -1,0 +1,10 @@
+# Data files
+type securetime_data_file, file_type, data_file_type;
+
+# Proc
+type proc_min_free_kbytes, fs_type, proc_type;
+type proc_sched_min_granularity_ns, fs_type, proc_type;
+
+# Sysfs
+type sysfs_battery_cmd, fs_type, sysfs_type;
+type sysfs_tap_to_wake, fs_type, sysfs_type;

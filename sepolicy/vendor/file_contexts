@@ -1,0 +1,9 @@
+# Binaries
+/vendor/bin/hw/hidl_aal_client  u:object_r:hidl_aal_client_exec:s0
+/vendor/bin/securetime          u:object_r:securetime_exec:s0
+
+# Data files
+/data/vendor/securetime(/.*)?   u:object_r:securetime_data_file:s0
+
+# Devices
+/dev/mtk_mmdvfs                 u:object_r:mtk_mmdvfs_device:s0
