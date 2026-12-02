@@ -4,6 +4,9 @@ dalvik.vm.dex2oat64.enabled=true
 # LMK
 ro.lmk.kill_heaviest_task=true
 
+# TEE
+ro.vendor.mtk_in_house_tee_support=true
+
 # USB
 sys.usb.ffs.aio_compat=true
 vendor.usb.controller=11201000.usb
