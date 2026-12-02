@@ -7,6 +7,9 @@
 from extract_utils.fixups_blob import (
     blob_fixups_user_type,
 )
+from extract_utils.fixups_lib import (
+    lib_fixups,
+)
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -25,6 +28,7 @@ module = ExtractUtilsModule(
     'mt8168-common',
     'amazon',
     blob_fixups=blob_fixups,
+    lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
 )
 
