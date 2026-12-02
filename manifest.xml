@@ -3,4 +3,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest version="4.0" type="device" target-level="7">
+    <hal format="hidl">
+        <name>android.hardware.gatekeeper</name>
+        <transport>hwbinder</transport>
+        <fqname>@1.0::IGatekeeper/default</fqname>
+    </hal>
 </manifest>
