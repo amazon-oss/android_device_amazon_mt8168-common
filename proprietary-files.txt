@@ -84,6 +84,16 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.6.so
 # Gatekeeper
 vendor/lib64/hw/gatekeeper.mt8168.so
 
+# Media
+vendor/lib/libMtkOmxMp3Dec.so
+vendor/lib/libmtk_drvb.so
+vendor/lib/libstagefrighthw.so
+vendor/lib/vendor.mediatek.hardware.pq@2.1.so
+vendor/lib/vendor.mediatek.hardware.pq@2.2.so
+vendor/lib/vendor.mediatek.hardware.pq@2.3.so
+vendor/lib/vendor.mediatek.hardware.pq@2.4.so
+vendor/lib/vendor.mediatek.hardware.pq@2.5.so
+
 # TEE
 vendor/bin/kisd
 vendor/etc/init/kisd.rc
