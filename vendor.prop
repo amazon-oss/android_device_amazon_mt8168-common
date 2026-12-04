@@ -31,6 +31,15 @@ ro.mtk_venc_inhouse_ready=1
 ro.vendor.mtk_config_max_dram_size=0xC0000000
 ro.vendor.mtk_sec_video_path_support=1
 
+# SurfaceFlinger
+debug.sf.early.app.duration=17666666
+debug.sf.early.sf.duration=15666667
+debug.sf.earlyGl.app.duration=17666666
+debug.sf.earlyGl.sf.duration=15666667
+debug.sf.late.app.duration=22333333
+debug.sf.late.sf.duration=11000000
+debug.sf.use_phase_offsets_as_durations=1
+
 # USB
 ro.vendor.usb.vid=0x1949
 
