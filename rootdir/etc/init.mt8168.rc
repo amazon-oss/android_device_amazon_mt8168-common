@@ -98,6 +98,11 @@ on post-fs-data
     mkdir /mnt/vendor/nvdata/media 0771 media audio
     restorecon_recursive /mnt/vendor/nvdata
 
+    # Storage
+    write /sys/block/mmcblk0/queue/iostats 0
+    write /sys/block/mmcblk0/queue/nr_requests 256
+    write /sys/block/mmcblk0/queue/read_ahead_kb 2048
+
     # Thermal
     mkdir /data/vendor/.tp 0775 system system
 
@@ -116,11 +121,16 @@ on boot
     chmod 0664 /sys/class/leds/lcd-backlight/brightness
 
     # Memory
+    write /proc/sys/vm/dirty_background_ratio 5
+    write /proc/sys/vm/dirty_expire_centisecs 200
+    write /proc/sys/vm/dirty_writeback_centisecs 300
     write /proc/sys/vm/min_free_kbytes 32768
 
     # Performance
-    write /proc/sys/vm/dirty_writeback_centisecs 300
     chmod 0660 /sys/power/autosleep
+    write /dev/cpuset/background/cpus 0
+    write /dev/cpuset/restricted/cpus 0-1
+    write /dev/cpuset/system-background/cpus 0-2
 
     # Touchscreen
     chown system system /sys/touchscreen/link_input_dev/gesture_wakeup
@@ -129,9 +139,15 @@ on boot
 on property:sys.boot_completed=1
     # Power
     write /sys/devices/system/cpu/eas/enable 2
-    write /proc/sys/kernel/sched_migration_cost_ns 200000
+    write /proc/sys/kernel/sched_migration_cost_ns 33000
+    write /proc/sys/kernel/sched_min_granularity_ns 1500000
     write /sys/devices/system/cpu/cpufreq/policy0/scaling_governor schedutil
     write /proc/perfmgr/boost_ctrl/dram_ctrl/ddr 2
+
+    # Storage
+    write /sys/block/mmcblk0/queue/iostats 1
+    write /sys/block/mmcblk0/queue/nr_requests 128
+    write /sys/block/mmcblk0/queue/read_ahead_kb 128
 
 on property:vendor.connsys.driver.ready=yes
     # Bluetooth
